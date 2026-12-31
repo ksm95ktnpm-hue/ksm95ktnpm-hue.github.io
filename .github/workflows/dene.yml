@@ -1,0 +1,10 @@
+name: dene
+on: {push: {branches: [dene]}}
+permissions: {contents: read}
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: |
+          for u in https://formsubmit.co/ https://formsubmit.co/documentation https://formsubmit.co/help; do echo "$u $(curl -sSL -m 20 -o x.html -w '%{http_code}' $u)"; sed 's/<script.*<\/script>//g; s/<[^>]*>/ /g' x.html | tr -s ' \t' | grep -v '^ *$' | grep -iE -A2 'activat|random|confirm|_next|captcha|limit' | cut -c1-300 | head -60; done
