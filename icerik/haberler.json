@@ -1,5 +1,20 @@
 [
     {
+        "id": 33,
+        "baslik": "Derince'deki çökmede ölen Murat Karslı toprağa verildi",
+        "ozet": "Hicret Camii'ndeki cenaze törenine Karslı'nın ailesi, Vali Aktaş ve belediye başkanları katıldı.",
+        "icerik": "Derince Denizciler Caddesi'nde kaldırımın çökmesi sonucu hayatını kaybeden Murat Karslı, 31 Aralık'ta toprağa verildi.\n\nKarslı için Derince'deki Hicret Camii'nde tören düzenlendi. Cenaze namazını Kocaeli İl Müftüsü Hüseyin Demirtaş kıldırdı.\n\nTörene Karslı'nın ailesi ve yakınlarının yanı sıra Kocaeli Valisi İlhami Aktaş, Büyükşehir Belediye Başkanı Tahir Büyükakın, ilçe belediye başkanları ve siyasi parti temsilcileri katıldı.\n\nOtobüs şoförü olan Karslı, dört çocuk babasıydı. Ailesine ve yakınlarına başsağlığı diliyoruz.\n\n## İnceleme sürüyor\n\nÇökmenin nedeni henüz açıklanmadı. Bölgedeki metro çalışması inceleme bitene kadar durduruldu.",
+        "kategori": "gundem",
+        "ilce": "derince",
+        "gorsel": "assets/foto/gecit.jpg",
+        "gorsel_not": "",
+        "kaynak": "İHA",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kaldirimin-cokmesi-sonucu-hayatini-kaybetmisti-son-yolculuguna-ugurlandi-119567927",
+        "manset": true,
+        "son_dakika": true,
+        "tarih": "2026-12-31 16:27"
+    },
+    {
         "id": 32,
         "baslik": "Erzurum'da tur otobüsü devrildi: 23 kişi öldü, 25 kişi yaralandı",
         "ozet": "Diyarbakır'dan Gürcistan'a giden otobüs, Tortum yolunda gece 02.30 sıralarında şarampole devrildi.",
@@ -93,7 +108,7 @@
         "id": 26,
         "baslik": "Derince'deki çökmede bir kişi öldü, metro çalışması durduruldu",
         "ozet": "Denizciler Caddesi'nde kaldırım dördüncü kez çöktü. Bakanlık, inceleme bitene kadar metro çalışmasını durdurdu.",
-        "icerik": "Derince Denizciler Caddesi'nde 30 Aralık günü saat 15.00 sıralarında kaldırım çöktü. Oluşan su dolu çukura düşen bir kişi, kaldırıldığı hastanede hayatını kaybetti. Aynı caddede daha önce üç kez çökme yaşanmıştı.\n\nCadde araç trafiğine kapatıldı, çukurun çevresi bariyerlerle kapatıldı.\n\n## Metro çalışması durdu\n\nUlaştırma ve Altyapı Bakanlığı, Körfezray Metrosu'nun bölgedeki çalışmasını inceleme bitene kadar durdurdu. Altyapı Yatırımları Genel Müdürü de Derince'ye geldi.\n\nÇökmenin metroyla ilgisi olup olmadığı henüz belli değil. Büyükşehir Belediye Başkanı Tahir Büyükakın, bölgede zemine beton verilerek güçlendirme yapıldığını, zemindeki suyun da araştırıldığını söyledi. Büyükakın, ihmal varsa üzerine gidileceğini belirtti.",
+        "icerik": "Derince Denizciler Caddesi'nde 30 Aralık günü saat 15.00 sıralarında kaldırım çöktü. Oluşan su dolu çukura düşen bir kişi, kaldırıldığı hastanede hayatını kaybetti. Aynı caddede 4, 23 ve 25 Aralık'ta da çökme yaşanmıştı. 4 Aralık'taki çökmede üç kişi yaralanmıştı.\n\nCadde araç trafiğine kapatıldı, çukurun çevresi bariyerlerle kapatıldı.\n\n## Metro çalışması durdu\n\nUlaştırma ve Altyapı Bakanlığı, Körfezray Metrosu'nun bölgedeki çalışmasını inceleme bitene kadar durdurdu. Altyapı Yatırımları Genel Müdürü de Derince'ye geldi.\n\nÇökmenin metroyla ilgisi olup olmadığı henüz belli değil. Büyükşehir Belediye Başkanı Tahir Büyükakın, bölgede zemine beton verilerek güçlendirme yapıldığını, zemindeki suyun da araştırıldığını söyledi. Büyükakın, ihmal varsa üzerine gidileceğini belirtti.\n\nÇukura 30 Aralık gecesi beton döküldü. Ekipler, çevredeki kaldırım taşlarını sökerek yeni bir çökme riskine karşı inceleme yapıyor. Esnaf, dükkânlarını açıp açamayacakları konusunda resmî bilgi verilmediğini söylüyor.",
         "kategori": "gundem",
         "ilce": "derince",
         "gorsel": "assets/foto/derince.jpg",
@@ -101,9 +116,9 @@
         "kaynak": "İHA",
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kocaelide-cokme-sonucu-bir-kisi-hayatini-kaybetti-metro-calismasi-durduruldu-119566887",
         "manset": true,
-        "son_dakika": true,
+        "son_dakika": false,
         "tarih": "2026-12-31 00:00",
-        "guncel": "2026-12-31 07:42"
+        "guncel": "2026-12-31 16:28"
     },
     {
         "id": 25,
@@ -147,7 +162,7 @@
         "gorsel_not": "",
         "kaynak": "İHA",
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kocaelide-6-ilcede-8-ulasim-projesine-2-2-milyar-liralik-yatirim-119566267",
-        "manset": true,
+        "manset": false,
         "son_dakika": false,
         "tarih": "2026-12-30 00:00"
     },
