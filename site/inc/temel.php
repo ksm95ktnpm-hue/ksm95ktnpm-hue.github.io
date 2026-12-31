@@ -57,6 +57,9 @@ function tarih(string $t, bool $saat = true): string {
     return $d->format('j ') . $ay[(int)$d->format('n')] . $d->format(' Y') . ($saat && $d->format('H:i') !== '00:00' ? $d->format(', H:i') : '');
 }
 function gun(): string { return ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'][(int)date('w')]; }
+/** Instagram'da doğrudan mesaj penceresini açan bağlantı */
+function instamesaj(): string { return preg_match('~instagram\.com/([\w.]+)~', ayar('instagram'), $m) ? 'https://ig.me/m/' . $m[1] : ayar('instagram'); }
+function instadugme(): string { return '<a class="dg insta" href="' . e(instamesaj()) . '" target="_blank" rel="noopener">Instagram\'dan haber yolla</a>'; }
 function weburl(string $u): string { return preg_match('~^https?://[^\s"<>]+$~i', $u) ? $u : ''; }
 /** Düz metni güvenli HTML'e çevirir: boş satır = paragraf, "## " = ara başlık, "- " = madde. */
 function metin(string $s): string {

@@ -39,7 +39,7 @@ function yan(int $haric = 0): void {
     echo '</ol></section>'; reklam('yan');
     echo '<section class="hizmet"><h2>Kentte lazım olur</h2>';
     foreach (['Nöbetçi eczaneler' => 'https://www.haberturk.com/nobetci-eczaneler/kocaeli', 'Hava durumu' => 'https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Kocaeli', 'Namaz vakitleri' => 'https://namazvakitleri.diyanet.gov.tr', 'Otobüs ve tramvay' => 'https://www.e-komobil.com', 'Su kesintileri' => 'https://www.isu.gov.tr', 'Son depremler' => 'https://deprem.afad.gov.tr/last-earthquakes.html'] as $a => $u) echo '<a href="' . $u . '" target="_blank" rel="noopener">' . $a . '</a>';
-    echo '</section><section class="ihbar"><h2>Haberin mi var?</h2><p>Mahallende olanı bize yaz, araştırıp haber yapalım.</p><a class="dg" href="/sayfa/haber-gonder">Haber gönder</a></section></aside>';
+    echo '</section><section class="ihbar"><h2>Haberin mi var?</h2><p>Mahallende olanı bize yaz, araştırıp haber yapalım.</p><div class="ikidg"><a class="dg" href="/sayfa/haber-gonder">E-postayla gönder</a>' . instadugme() . '</div></section></aside>';
 }
 function turkiye_kutu(): string { return '<section class="trson" id="trson" hidden><h2>Türkiye\'den son başlıklar</h2><p></p><ul></ul></section>'; }
 function son(): void { ?>

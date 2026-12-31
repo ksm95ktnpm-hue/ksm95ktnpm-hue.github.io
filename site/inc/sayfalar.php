@@ -12,10 +12,9 @@ $SAY = [
 ];
 if ($s === 'haber-gonder' && STATIK) {
     $fu = weburl(ayar('form_url')); bas('Haber gönder | İzmit Gündem', 'Mahallenizde olanı İzmit Gündem\'e yazın.');
-    echo '<div class="dar"><h1>Haber gönder</h1><p>Ne oldu, nerede, ne zaman? Acil bir durum varsa önce 112\'yi ara.</p>';
+    echo '<div class="dar"><h1>Haber gönder</h1><p>Ne oldu, nerede, ne zaman? Acil bir durum varsa önce 112\'yi ara.</p><p class="instasatir">' . instadugme() . '<small>Fotoğraf ve video için en kolay yol.</small></p>' . ($fu || ayar('form_eposta') ? '<h2>E-postayla gönder</h2>' : '');
     if ($fu) echo '<form method="post" action="' . e($fu) . '" class="form"><input type="hidden" name="_subject" value="Siteden haber geldi"><input type="hidden" name="_next" value="' . e(rtrim(ayar('site_url'), '/')) . '/sayfa/haber-gonder#tesekkurler"><label for="metin">Haber</label><textarea id="metin" name="Haber" rows="7" required minlength="10" maxlength="4000"></textarea><label for="ad">Adın <small>(zorunlu değil)</small></label><input id="ad" name="Ad" maxlength="80" autocomplete="name"><label for="iletisim">E-posta <small>(zorunlu değil)</small></label><input id="iletisim" name="email" type="email" maxlength="120" autocomplete="email"><div class="tuzak" aria-hidden="true"><label for="web">Boş bırakın</label><input id="web" name="_honey" tabindex="-1" autocomplete="off"></div><button class="dg">Gönder</button></form>';
     elseif ($fe = filter_var(ayar('form_eposta'), FILTER_VALIDATE_EMAIL)) echo '<form class="form" id="epostaform" data-e="' . e($fe) . '"><label for="metin">Haber</label><textarea id="metin" rows="7" required minlength="10" maxlength="1500"></textarea><label for="ad">Adın <small>(zorunlu değil)</small></label><input id="ad" maxlength="80" autocomplete="name"><button class="dg">E-postayla gönder</button><p class="kucuk">Düğmeye basınca e-posta uygulaman açılır, orada gönder tuşuna basman yeterli. Fotoğrafı da oradan ekleyebilirsin. Açılmazsa şu adrese yaz: <a href="mailto:' . e($fe) . '">' . e($fe) . '</a></p></form>';
-    else echo '<p><br>Haberini, fotoğrafını ve videonu Instagram\'dan mesajla gönder.</p><p><br><a class="dg" href="' . e(ayar('instagram')) . '" target="_blank" rel="noopener">@izmitgundem hesabına yaz</a></p>';
     echo '</div>'; son(); return;
 }
 if ($s === 'haber-gonder') {
