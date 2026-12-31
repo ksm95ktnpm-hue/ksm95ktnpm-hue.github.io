@@ -30,3 +30,7 @@
     });
   }
 }
+document.getElementById('epostaform')?.addEventListener('submit', e => {
+  e.preventDefault(); const f = e.target, ad = f.querySelector('#ad').value.trim();
+  location.href = 'mailto:' + f.dataset.e + '?subject=' + encodeURIComponent('Siteden haber') + '&body=' + encodeURIComponent(f.querySelector('#metin').value.trim().replace(/\n/g, '\r\n') + (ad ? '\r\n\r\n' + ad : ''));
+});

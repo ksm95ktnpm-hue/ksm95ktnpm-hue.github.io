@@ -12,6 +12,7 @@ const AYAR = [
     'site_url' => 'https://www.izmitgundem.com', 'instagram' => 'https://www.instagram.com/izmitgundem',
     'eposta' => '', 'telefon' => '', 'adres' => '', 'sahibi' => '', 'sorumlu' => '', 'yer_saglayici' => '',
     'reklam_ust_gorsel' => '', 'reklam_ust_link' => '', 'reklam_yan_gorsel' => '', 'reklam_yan_link' => '', 'reklam_ic_gorsel' => '', 'reklam_ic_link' => '', 'adsense' => '',
+    'form_eposta' => '', // doluysa form, okurun e-posta uygulamasını bu adrese yazılmış mesajla açar (adres sayfada görünür)
     'form_url' => '', // düz HTML sürümünde mesaj formunun gönderileceği adres
     'bildirim' => '', // okur mesajları buraya gelir, sitede görünmez
 ];
