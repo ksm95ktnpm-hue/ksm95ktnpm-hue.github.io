@@ -1,18 +1,19 @@
 [
     {
         "id": 46,
-        "baslik": "SEKA Tüneli girişinde iki otomobil takla attı",
-        "ozet": "D-100'ün Ankara yönündeki kazada yaralılar var. Trafik durma noktasına geldi.",
-        "icerik": "İzmit'te 31 Aralık akşamı D-100 Karayolu'nun Ankara yönünde, SEKA Tüneli girişinde kaza oldu. İki otomobil takla attı.\n\nKazada yaralananlar olduğu bildirildi. Yaralıların sayısı ve sağlık durumu henüz açıklanmadı.\n\nYerel basındaki haberlere göre bir otomobilin aniden fren yaptığı ve arkadan gelen araçların birbirine çarptığı öne sürülüyor. Kazanın kesin nedeni belli değil. Polis inceleme başlattı.\n\nKaza nedeniyle Ankara yönünde trafik durma noktasına geldi. Yeni bilgi geldikçe haberi güncelleyeceğiz.",
+        "baslik": "SEKA Tüneli'nde dört otomobil çarpıştı: 1 yaralı",
+        "ozet": "D-100'ün Ankara yönündeki kazada bir araç takla attı, bir araç yan devrildi.",
+        "icerik": "İzmit'te 31 Aralık akşamı D-100 Karayolu'nun Ankara yönünde, SEKA Tüneli'nde dört otomobil birbirine girdi. Kazada bir kişi yaralandı.\n\nÇarpışmanın etkisiyle otomobillerden biri takla atarak ters döndü, bir diğeri yan devrildi. Yaralanan kişi araçlardan birinde yolcuydu. Sürücüler yara almadan kurtuldu. Yaralının sağlık durumu hakkında bilgi verilmedi.\n\nKaza yerine itfaiye, sağlık ve polis ekipleri geldi. Araçlarda büyük hasar oluştu. Bir süre aksayan ulaşım, ekiplerin çalışmasıyla kontrollü olarak sağlanmaya başladı.\n\nDüzeltme: İlk haberimizde iki otomobilin takla attığını yazmıştık. Yeni bilgilere göre araçlardan biri takla attı, diğeri yan devrildi.",
         "kategori": "asayis",
         "ilce": "izmit",
         "gorsel": "assets/foto/tunel.jpg",
         "gorsel_not": "",
-        "kaynak": "Kocaeli Denge",
-        "kaynak_url": "https://www.kocaelidenge.com/haber/29433131/seka-tuneli-girisinde-zincirleme-kaza-iki-otomobil-takla-atti",
+        "kaynak": "İHA",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/tunelde-4-arac-birbirine-girdi-bir-otomobil-takla-atti-1-yarali-119568214",
         "manset": true,
         "son_dakika": true,
-        "tarih": "2026-12-31 22:18"
+        "tarih": "2026-12-31 22:18",
+        "guncel": "2026-12-31 22:40"
     },
     {
         "id": 45,
