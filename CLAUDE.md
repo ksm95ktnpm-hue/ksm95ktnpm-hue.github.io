@@ -13,6 +13,7 @@ Sitenin sahibi Türkçe konuşur ve teknik bilgi istemez. Yanıtlar kısa, sade 
 - Kesinleşmemiş suçlamada isim yazma, "iddia" ve "soruşturma sürüyor" ayrımını koru. Kamu görevlisi hakkındaki yargı haberinde sürecin durumunu belirt.
 - Çocukların, mağdurların ve intihar olaylarının kimliğini ve ayrıntısını yazma.
 - Emin olunmayan sayı, isim veya sebep yazılmaz. Yanlış çıkan bilgi düzeltilir ve haberde belirtilir.
+- Ölümlü haberlerde eğlence ya da tatil görüntüsü kullanma.
 - Görsel yalnızca `site/assets/foto/kunye.json` listesindeki serbest lisanslı fotoğraflardan ya da sahibin kendi gönderdiği fotoğraflardan seçilir.
 - En çok 6 manşet, en çok 2 son dakika olsun. Bir günden eski son dakika işaretini, üç günden eski manşeti kaldır.
 - Haber gönderme formu `icerik/ayarlar.json` içindeki `form_eposta` adresine yazdırır; sahibi bu adresin görünmesini onayladı.
