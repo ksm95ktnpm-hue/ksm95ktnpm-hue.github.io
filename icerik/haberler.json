@@ -1,5 +1,20 @@
 [
     {
+        "id": 46,
+        "baslik": "SEKA Tüneli girişinde iki otomobil takla attı",
+        "ozet": "D-100'ün Ankara yönündeki kazada yaralılar var. Trafik durma noktasına geldi.",
+        "icerik": "İzmit'te 31 Aralık akşamı D-100 Karayolu'nun Ankara yönünde, SEKA Tüneli girişinde kaza oldu. İki otomobil takla attı.\n\nKazada yaralananlar olduğu bildirildi. Yaralıların sayısı ve sağlık durumu henüz açıklanmadı.\n\nYerel basındaki haberlere göre bir otomobilin aniden fren yaptığı ve arkadan gelen araçların birbirine çarptığı öne sürülüyor. Kazanın kesin nedeni belli değil. Polis inceleme başlattı.\n\nKaza nedeniyle Ankara yönünde trafik durma noktasına geldi. Yeni bilgi geldikçe haberi güncelleyeceğiz.",
+        "kategori": "asayis",
+        "ilce": "izmit",
+        "gorsel": "assets/foto/tunel.jpg",
+        "gorsel_not": "",
+        "kaynak": "Kocaeli Denge",
+        "kaynak_url": "https://www.kocaelidenge.com/haber/29433131/seka-tuneli-girisinde-zincirleme-kaza-iki-otomobil-takla-atti",
+        "manset": true,
+        "son_dakika": true,
+        "tarih": "2026-12-31 22:18"
+    },
+    {
         "id": 45,
         "baslik": "Kocaeli'de yılbaşı gecesi 6 bin güvenlik görevlisi sahada",
         "ozet": "Vali İlhami Aktaş, üç günlük tedbirlerde 11 binden fazla kamu personelinin görev alacağını söyledi.",
@@ -161,7 +176,7 @@
         "gorsel_not": "",
         "kaynak": "İHA",
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/yilbasi-gecesi-toplu-ulasimda-ek-sefer-duzenlemesi-119567419",
-        "manset": true,
+        "manset": false,
         "son_dakika": false,
         "tarih": "2026-12-31 11:10"
     },
@@ -207,7 +222,7 @@
         "kaynak": "Habertürk, DHA",
         "kaynak_url": "https://www.haberturk.com/gundem/son-dakika-erzurum-da-kaza-23-kisi-hayatini-kaybetti-3939091",
         "manset": true,
-        "son_dakika": true,
+        "son_dakika": false,
         "tarih": "2026-12-31 07:42",
         "guncel": "2026-12-31 16:43"
     },
