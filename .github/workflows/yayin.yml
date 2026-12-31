@@ -2,14 +2,11 @@ name: Siteyi yayınla
 on:
   push:
     branches: [main]
-  # GitHub kendi otomatik sayfasını yayınlarsa hemen arkasından gerçek site yayınlanır
-  workflow_run:
-    workflows: ['pages build and deployment']
-    types: [completed]
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -34,5 +31,18 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub'ın kendi otomatik sayfası (pages build and deployment) bitsin ki gerçek site en son yayınlansın
+      - if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 15
+          for i in $(seq 40); do
+            d=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&event=dynamic" --jq '[.workflow_runs[].status]|join(" ")' || true)
+            echo "$i: $d"
+            if [ -z "$d" ] && [ "$i" -gt 5 ]; then break; fi
+            if [ -n "$d" ] && [ -z "$(echo "$d" | sed 's/completed//g' | tr -d ' ')" ]; then break; fi
+            sleep 6
+          done
       - id: d
         uses: actions/deploy-pages@v4
