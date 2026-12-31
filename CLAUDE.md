@@ -15,6 +15,7 @@ Sitenin sahibi Türkçe konuşur ve teknik bilgi istemez. Yanıtlar kısa, sade 
 - Emin olunmayan sayı, isim veya sebep yazılmaz. Yanlış çıkan bilgi düzeltilir ve haberde belirtilir.
 - Ölümlü haberlerde eğlence ya da tatil görüntüsü kullanma.
 - Görsel yalnızca `site/assets/foto/kunye.json` listesindeki serbest lisanslı fotoğraflardan ya da sahibin kendi gönderdiği fotoğraflardan seçilir.
+- Görsel haberin konusuyla ilgili olmalı (ilaç haberine ilaç, otobüs haberine otobüs). Uygunu yoksa Pexels'ten (images.pexels.com) ya da Wikimedia Commons'tan bul, 1200x675 kırp, `kunye.json` dosyasına ekle, "(temsili)" yaz. Saat kulesi gibi genel görüntüleri ilgisiz haberde kullanma. Ajans ve gazete fotoğrafı izinsiz konmaz.
 - En çok 6 manşet, en çok 2 son dakika olsun. Bir günden eski son dakika işaretini, üç günden eski manşeti kaldır.
 - Haber gönderme formu `icerik/ayarlar.json` içindeki `form_eposta` adresine yazdırır; sahibi bu adresin görünmesini onayladı.
 - Depo herkese açıktır: başka e-posta, şifre, kişisel bilgi koyma.
