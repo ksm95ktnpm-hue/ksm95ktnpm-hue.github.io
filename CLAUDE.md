@@ -15,4 +15,5 @@ Sitenin sahibi Türkçe konuşur ve teknik bilgi istemez. Yanıtlar kısa, sade 
 - Emin olunmayan sayı, isim veya sebep yazılmaz. Yanlış çıkan bilgi düzeltilir ve haberde belirtilir.
 - Görsel yalnızca `site/assets/foto/kunye.json` listesindeki serbest lisanslı fotoğraflardan ya da sahibin kendi gönderdiği fotoğraflardan seçilir.
 - En çok 6 manşet, en çok 2 son dakika olsun. Bir günden eski son dakika işaretini, üç günden eski manşeti kaldır.
-- Depo herkese açıktır: e-posta, şifre, kişisel bilgi koyma.
+- Haber gönderme formu `icerik/ayarlar.json` içindeki `form_eposta` adresine yazdırır; sahibi bu adresin görünmesini onayladı.
+- Depo herkese açıktır: başka e-posta, şifre, kişisel bilgi koyma.
