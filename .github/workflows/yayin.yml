@@ -28,6 +28,7 @@ jobs:
       - id: p
         uses: actions/configure-pages@v5
       - run: php kur.php "${{ steps.p.outputs.base_url }}"
+      - run: for i in 1 2 3; do echo tamam > "_site/yayin-$GITHUB_RUN_ID-$i.txt"; done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -45,4 +46,16 @@ jobs:
             sleep 6
           done
       - id: d
+        uses: actions/deploy-pages@v4
+      # Yayından sonra gerçek site açılmadıysa (otomatik sayfa üstüne yazdıysa) bir kez daha yayınla
+      - id: k
+        run: |
+          for i in 1 2 3; do
+            sleep 15
+            if curl -sf -m 10 "${{ steps.p.outputs.base_url }}/yayin-$GITHUB_RUN_ID-$i.txt" | grep -q tamam; then
+              echo "durum=iyi" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+          done
+          echo "durum=tekrar" >> "$GITHUB_OUTPUT"
+      - if: steps.k.outputs.durum == 'tekrar'
         uses: actions/deploy-pages@v4
