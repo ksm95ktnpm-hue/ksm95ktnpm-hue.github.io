@@ -1,5 +1,35 @@
 [
     {
+        "id": 58,
+        "baslik": "Galata Köprüsü'nde Filistin'e destek yürüyüşü",
+        "ozet": "Yeni yılın ilk sabahında camilerden yürüyenler köprüde buluştu.",
+        "icerik": "İstanbul'da yeni yılın ilk sabahında Filistin'e destek için yürüyüş yapıldı. Sabah namazının ardından Ayasofya, Sultanahmet, Fatih, Süleymaniye ve Eminönü Yeni Cami'den yola çıkanlar, saat 08.30'da Galata Köprüsü'nde buluştu.\n\nYürüyüşü TÜGVA öncülüğünde Milli İrade Platformu ve İnsanlık İttifakı düzenledi. Habertürk, katılımı yaklaşık 670 bin kişi olarak duyurdu.\n\nKöprüde konuşan Bilal Erdoğan, \"İnsanlığa uyanma çağrısı yapıyoruz\" dedi. Bakanlar ve spor kulüplerinin temsilcileri de yürüyüşe katıldı.",
+        "kategori": "turkiye",
+        "ilce": "",
+        "gorsel": "assets/foto/galata.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk, CNN Türk",
+        "kaynak_url": "https://www.haberturk.com/spor/spor-camiasi-filistin-icin-tek-yurek-oldu-buyuk-filistin-yuruyusu-ne-katildi-3939319",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-01 10:14"
+    },
+    {
+        "id": 57,
+        "baslik": "Büyükakın yılın son gününde huzurevini ziyaret etti",
+        "ozet": "Genel Sekreter Baraçlı da gece görev başındaki belediye çalışanlarının yanındaydı.",
+        "icerik": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, yılın son gününde Kocaeli Huzurevi'ne gitti. Huzurevi sakinleriyle sohbet etti, yeni yıl mesajını da oradan verdi. Büyükakın aynı gün Gebze'de şehit ailelerini ziyaret etti.\n\n## Gece çalışanlara ziyaret\n\nBelediyenin Genel Sekreteri Hayri Baraçlı, yılbaşı gecesi görev yapan personelle buluştu. 153 Çağrı Merkezi, Ambulans Komuta Merkezi, İzmit'teki Zabıta Saha Komuta Merkezi ve Derince İtfaiye Müfrezesi durakları arasındaydı.",
+        "kategori": "gundem",
+        "ilce": "",
+        "gorsel": "assets/foto/yasli.jpg",
+        "gorsel_not": "",
+        "kaynak": "İHA",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/buyukakin-ve-baracli-yeni-yil-gecesinde-sahadaydi-119568561",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-01 10:05"
+    },
+    {
         "id": 55,
         "baslik": "Osmangazi Köprüsü otomobile 1.290 lira oldu",
         "ozet": "Köprü ve otoyollarda yeni geçiş ücretleri 1 Ocak'ta başladı.",
@@ -58,6 +88,21 @@
         "manset": false,
         "son_dakika": false,
         "tarih": "2027-01-01 00:45"
+    },
+    {
+        "id": 56,
+        "baslik": "Milli Piyango'da 1 milyar lira internetten alınan çeyrek bilete çıktı",
+        "ozet": "Kazanan numara 3647539. Amorti 4 ve 5.",
+        "icerik": "Milli Piyango yılbaşı çekilişinde 1 milyar liralık büyük ikramiye 3647539 numaralı çeyrek bilete çıktı.\n\nBilet internetten alındığı için ikramiyenin hangi ile gittiği bilinmiyor.\n\nAmorti kazandıran son rakamlar 4 ve 5 oldu. Çekilişte toplam 5 milyar 796 milyon 300 bin lira ikramiye dağıtıldı.\n\nBiletinizi Milli Piyango Online'ın resmî sitesinden veya uygulamasından sorgulayabilirsiniz.",
+        "kategori": "turkiye",
+        "ilce": "",
+        "gorsel": "assets/foto/bilet.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk, CNN Türk",
+        "kaynak_url": "https://www.haberturk.com/bilgi/foto/yilbasi-buyuk-ikramiyesi-hangi-ile-gitti-milli-piyango-2027-buyuk-ikramiye-hangi-ile-cikti-kazanan-numara-belli-oldu-mu-3937950",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-01 00:22"
     },
     {
         "id": 51,
@@ -335,7 +380,7 @@
         "id": 34,
         "baslik": "Ev ve arsa satışında güvenli ödeme 1 Ocak'ta zorunlu oluyor",
         "ozet": "Para, tapu devri bitene kadar bankada bekletilecek.",
-        "icerik": "Ev ve arsa satışlarında Güvenli Ödeme Sistemi 1 Ocak 2027'den itibaren zorunlu olacak. Amaç, dolandırıcılığı ve kayıt dışı satışı önlemek.\n\n## Nasıl işleyecek?\n\n- Satıcı, Web Tapu'dan başvurup bankayı, tutarı ve IBAN'ını girecek.\n- Alıcı ve satıcıya SMS ile bir referans numarası gelecek.\n- Alıcı bu numarayla parayı kendi bankasından gönderecek.\n- Para, tapu devri bitince satıcının hesabına geçecek.\n\nTicaret Bakanlığı, sistem için ayrıca telefonla arama ya da SMS onayı istenmeyeceğini belirtti. Böyle bir arama gelirse dolandırıcılık olabilir.",
+        "icerik": "Ev ve arsa satışlarında Güvenli Ödeme Sistemi 1 Ocak 2027'den itibaren zorunlu. Amaç, dolandırıcılığı ve kayıt dışı satışı önlemek.\n\n## Nasıl işleyecek?\n\n- Satıcı, Web Tapu'dan başvurup bankayı, tutarı ve IBAN'ını girecek.\n- Alıcı ve satıcıya SMS ile bir referans numarası gelecek.\n- Alıcı bu numarayla parayı kendi bankasından gönderecek.\n- Para, tapu devri bitince satıcının hesabına geçecek.\n\nTicaret Bakanlığı, sistem için ayrıca telefonla arama ya da SMS onayı istenmeyeceğini belirtti. Böyle bir arama gelirse dolandırıcılık olabilir.",
         "kategori": "turkiye",
         "ilce": "",
         "gorsel": "assets/foto/anahtar.jpg",
@@ -350,7 +395,7 @@
         "id": 32,
         "baslik": "Erzurum'da tur otobüsü devrildi: 23 kişi öldü, 26 kişi yaralandı",
         "ozet": "Diyarbakır'dan Gürcistan'a giden otobüs, Tortum yolunda gece 02.30 sıralarında şarampole devrildi.",
-        "icerik": "Erzurum'un Tortum ilçesinde bir tur otobüsü şarampole devrildi. 23 kişi hayatını kaybetti, 26 kişi yaralandı.\n\nKaza, 31 Aralık gecesi saat 02.30 sıralarında Erzurum-Tortum kara yolunda oldu. Diyarbakır'dan Gürcistan'a giden otobüs yaklaşık 50 metre aşağı yuvarlandı. Otobüs, aynı firmaya ait yedi araçlık bir turun parçasıydı.\n\n## Soruşturma sürüyor\n\nErzurum Valisi Aydın Baruş, ilk açıklamasında kazanın buzlanmadan kaynaklandığını söyledi. İçişleri Bakanı Mustafa Çiftçi ise olayda bir \"ihmaller zinciri\" olduğunu belirtti.\n\nOtobüsü, kayıtlarda görünen şoförün değil başka birinin kullandığı belirlendi. Kaza için savcılar, bakanlık müfettişleri ve üç kişilik bilirkişi heyeti görevlendirildi.\n\nSabah saatlerinde 25 olarak açıklanan yaralı sayısı güncellendi.\n\n## Yaralıların durumu\n\nErzurum Şehir Hastanesi Başhekimi Mesud Fakirullahoğlu, yedi yaralının yoğun bakımda olduğunu açıkladı. Kazadan kurtulan bir yolcu, otobüsün daha önce de kaydığını, sonra toparladığını anlattı.",
+        "icerik": "Erzurum'un Tortum ilçesinde bir tur otobüsü şarampole devrildi. 23 kişi hayatını kaybetti, 26 kişi yaralandı.\n\nKaza, 31 Aralık gecesi saat 02.30 sıralarında Erzurum-Tortum kara yolunda oldu. Diyarbakır'dan Gürcistan'a giden 41 plakalı otobüs yaklaşık 50 metre aşağı yuvarlandı. Otobüs, aynı firmaya ait yedi araçlık bir turun parçasıydı.\n\n## Soruşturma sürüyor\n\nErzurum Valisi Aydın Baruş, ilk açıklamasında kazanın buzlanmadan kaynaklandığını söyledi. İçişleri Bakanı Mustafa Çiftçi ise olayda bir \"ihmaller zinciri\" olduğunu belirtti.\n\nOtobüsü, kayıtlarda görünen şoförün değil ikinci bir sürücünün kullandığı belirlendi. Kazada yaralanan bu sürücü hakkında 1 Ocak'ta gözaltı kararı verildi. Sürücü, tedavisinin ardından gözaltına alınacak.\n\nDiğer şüpheliler bilirkişi raporundan sonra belirlenecek. Soruşturmayı iki başsavcı vekili ve beş savcı yürütüyor.\n\nKazada ölen 23 kişinin kimliği belirlendi, cenazeler ailelerine teslim edilmeye başlandı.\n\nSabah saatlerinde 25 olarak açıklanan yaralı sayısı güncellendi.\n\n## Yaralıların durumu\n\nErzurum Şehir Hastanesi Başhekimi Mesud Fakirullahoğlu, yedi yaralının yoğun bakımda olduğunu açıkladı. Kazadan kurtulan bir yolcu, otobüsün daha önce de kaydığını, sonra toparladığını anlattı.",
         "kategori": "turkiye",
         "ilce": "",
         "gorsel": "assets/foto/erzurumyol.jpg",
@@ -360,7 +405,7 @@
         "manset": true,
         "son_dakika": false,
         "tarih": "2026-12-31 07:42",
-        "guncel": "2026-12-31 22:43"
+        "guncel": "2027-01-01 10:44"
     },
     {
         "id": 31,
@@ -457,7 +502,7 @@
         "id": 25,
         "baslik": "1 Ocak'tan itibaren otobüs 50, tramvay 43 lira",
         "ozet": "Kocaeli'de toplu taşımaya yüzde 19 zam geldi. Kocaelikart vizesi yapılmamış kartlardan tam ücret alınacak.",
-        "icerik": "Kocaeli'de toplu taşımanın yeni ücretleri 1 Ocak 2027'de başlıyor. Karar, Büyükşehir Belediye Meclisi'nin 17 Aralık'taki toplantısında alınmıştı.\n\n## Yeni tam bilet ücretleri\n\n- Şehir içi otobüs: 42 liradan 50 liraya\n- Tramvay: 36 liradan 43 liraya\n- Vapur: 50,50 liradan 60,50 liraya\n- Karamürsel-İzmit: 93 liradan 110,75 liraya\n- Gölcük, Körfez ve Başiskele'den İzmit'e: 58,75 liradan 70 liraya\n\n## İndirimli kart kullananlar dikkat\n\nVizesi yapılmamış indirimli kartlardan 1 Ocak'tan itibaren tam ücret kesilecek. Yerel basındaki bilgiye göre kartı yılbaşından önce bir kez kullanmak vize için yeterli. 65 yaş üstü yolcular ücretsiz binmeye devam edecek.",
+        "icerik": "Kocaeli'de toplu taşımanın yeni ücretleri 1 Ocak 2027'de başladı. Karar, Büyükşehir Belediye Meclisi'nin 17 Aralık'taki toplantısında alınmıştı.\n\n## Yeni tam bilet ücretleri\n\n- Şehir içi otobüs: 42 liradan 50 liraya\n- Tramvay: 36 liradan 43 liraya\n- Vapur: 50,50 liradan 60,50 liraya\n- Karamürsel-İzmit: 93 liradan 110,75 liraya\n- Gölcük, Körfez ve Başiskele'den İzmit'e: 58,75 liradan 70 liraya\n\n## İndirimli kart kullananlar dikkat\n\nVizesi yapılmamış indirimli kartlardan 1 Ocak'tan itibaren tam ücret kesilecek. Yerel basındaki bilgiye göre kartı yılbaşından önce bir kez kullanmak vize için yeterli. 65 yaş üstü yolcular ücretsiz binmeye devam edecek.",
         "kategori": "ekonomi",
         "ilce": "",
         "gorsel": "assets/foto/tramvay.jpg",
