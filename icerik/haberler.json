@@ -1,5 +1,50 @@
 [
     {
+        "id": 72,
+        "baslik": "Bakanlık: Tavuk etinde kesinti beklenmiyor",
+        "ozet": "Üretici birliği 1 Ocak'tan itibaren üretimi durduracağını açıklamıştı.",
+        "icerik": "Tarım ve Orman Bakanlığı, tavuk eti arzında bir kesinti beklemediğini duyurdu.\n\nAçıklama, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin 1 Ocak'tan itibaren üretimi durduracağını bildirmesi üzerine geldi.\n\nBakanlığa göre birliğe üye yetiştiricilerin kapasitesi, Türkiye'deki toplam etlik tavuk kapasitesinin yüzde 1,1'i. Ülkedeki ticari işletmelerde aralık ayında yaklaşık 155,5 milyon hayvan vardı.\n\nBakanlık, bu açıklamaların fiyat artışına gerekçe yapılmaması için piyasanın izlendiğini de belirtti.",
+        "kategori": "turkiye",
+        "ilce": "",
+        "gorsel": "assets/foto/tavuk.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://www.haberturk.com/ekonomi/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-3939473",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-01 18:37"
+    },
+    {
+        "id": 71,
+        "baslik": "Gıda etiketlerinde yeni dönem: \"Tadında\" ifadesi yasak",
+        "ozet": "Yer fıstıklı baklava artık yalnızca \"fıstıklı\" diye satılamayacak.",
+        "icerik": "Gıda etiketlerinde yeni kurallar 1 Ocak'ta zorunlu hale geldi. Değişiklikleri Tarım ve Orman Bakanı İbrahim Yumaklı anlattı.\n\n## Neler değişti?\n\n- Ürünün adı ve net miktarı ilk bakışta görülecek yere yazılacak.\n- \"Tadında\" ve \"lezzetinde\" gibi yanıltıcı ifadeler kullanılamayacak.\n- Yalnızca aroma içeren üründe o meyvenin görseli olmayacak.\n- İçinde az miktarda muz tozu olan bisküviye \"muzlu\" değil \"muz aromalı\" denecek.\n- Yer fıstığıyla yapılan baklavada \"yer fıstıklı\" yazacak.\n- Aynı ilde üç ve daha fazla şubesi olan işletmeler menüde içerik ve kalori bilgisi verecek.\n\n## Sırada ne var?\n\nSüt ve et ürünlerindeki yeni kurallar 1 Nisan'da, peynirdekiler 1 Mayıs'ta zorunlu olacak. \"Tost peyniri\" ve \"kahvaltılık peynir\" adları kullanılamayacak.",
+        "kategori": "turkiye",
+        "ilce": "",
+        "gorsel": "assets/foto/market.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://www.haberturk.com/ekonomi/gida-etiketlerinde-tadinda-donemi-bitti-3939456",
+        "manset": true,
+        "son_dakika": false,
+        "tarih": "2027-01-01 17:41"
+    },
+    {
+        "id": 70,
+        "baslik": "Kocaelispor'da üyelik işlemleri internete taşındı",
+        "ozet": "Üyeler aidatlarını internetten ödeyebilecek.",
+        "icerik": "Kocaelispor, üyelik işlemlerini internete taşıdı. Sistem 1 Ocak'ta açıldı.\n\nGenel kurul üyeleri uye.kocaelispor.com.tr adresinden kimlik numarasıyla giriş yapabiliyor. Aidat borcu buradan ödenebiliyor, adres ve telefon bilgileri güncellenebiliyor.\n\nKulübe üye olmak isteyen taraftarlar da resmî sitedeki \"Üye ol\" bölümünden başvurabilecek.",
+        "kategori": "spor",
+        "ilce": "",
+        "gorsel": "assets/foto/kulup.jpg",
+        "gorsel_not": "",
+        "kaynak": "AA",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kocaelispor-uyelik-islemlerini-dijitale-tasidi-119568977",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-01 16:59"
+    },
+    {
         "id": 69,
         "baslik": "Motorlu bisiklete trafik sigortası zorunlu oldu",
         "ozet": "50 cc'ye kadar benzinli ve 4 kilovata kadar elektrikli araçları kapsıyor.",
@@ -18,7 +63,7 @@
         "id": 68,
         "baslik": "Kandıra'da traktör şarampole devrildi, sürücü öldü",
         "ozet": "Kaza Kocakaymaz Mahallesi'nde oldu.",
-        "icerik": "Kandıra'da bir traktör şarampole devrildi. 65 yaşındaki sürücü hayatını kaybetti.\n\nKaza, Kocakaymaz Mahallesi'nin Hacıgaziler mevkisinde oldu. İhbar üzerine bölgeye sağlık ve jandarma ekipleri gitti. Sağlık görevlileri, sürücünün olay yerinde öldüğünü belirledi.\n\nCenaze otopsi için morga kaldırıldı. Kazanın nedeni henüz açıklanmadı.",
+        "icerik": "Kandıra'da bir traktör şarampole devrildi. Traktörün altında kalan 66 yaşındaki sürücü hayatını kaybetti.\n\nKaza, saat 15.30 sıralarında Kocakaymaz Mahallesi'nin Hacıgaziler mevkisinde oldu. İhbar üzerine bölgeye itfaiye, sağlık ve jandarma ekipleri gitti. Sağlık görevlileri, sürücünün olay yerinde öldüğünü belirledi.\n\nCenaze morga kaldırıldı. Kazanın nedeni henüz açıklanmadı.\n\nDüzeltme: İlk haberimizde sürücünün yaşını 65 olarak yazmıştık.",
         "kategori": "asayis",
         "ilce": "kandira",
         "gorsel": "assets/foto/traktor.jpg",
@@ -27,7 +72,8 @@
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kocaelide-sarampole-devrilen-traktorun-surucusu-oldu-119568932",
         "manset": false,
         "son_dakika": true,
-        "tarih": "2027-01-01 15:56"
+        "tarih": "2027-01-01 15:56",
+        "guncel": "2027-01-01 19:43"
     },
     {
         "id": 67,
@@ -63,7 +109,7 @@
         "id": 65,
         "baslik": "Başiskele'de motosiklet kazası: 1 ölü, 1 yaralı",
         "ozet": "Otomobille motosiklet çarpıştı, otomobil sürücüsü gözaltına alındı.",
-        "icerik": "Başiskele'nin Yeşilyurt Mahallesi'nde yılbaşı gecesi bir otomobille motosiklet çarpıştı. Motosikletteki iki kişiden biri hayatını kaybetti, diğeri yaralandı.\n\nYaralı hastaneye kaldırıldı. Otomobilin sürücüsü gözaltına alındı.\n\nKazanın nasıl olduğu ve kimin kusurlu olduğu henüz belli değil.",
+        "icerik": "Başiskele'nin Yeşilyurt Mahallesi'nde yılbaşı gecesi bir otomobille motosiklet çarpıştı. Motosikletteki iki kişi yaralanarak hastaneye kaldırıldı. Yaralılardan biri kurtarılamadı. Otomobilin sürücüsü gözaltına alındı.\n\nKazanın nasıl olduğu ve kimin kusurlu olduğu henüz belli değil.",
         "kategori": "asayis",
         "ilce": "basiskele",
         "gorsel": "assets/foto/ambulans.jpg",
@@ -72,7 +118,8 @@
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/otomobil-ile-motosiklet-carpisti-1-olu-1-yarali-119568813",
         "manset": true,
         "son_dakika": true,
-        "tarih": "2027-01-01 13:42"
+        "tarih": "2027-01-01 13:42",
+        "guncel": "2027-01-01 19:43"
     },
     {
         "id": 64,
@@ -100,7 +147,7 @@
         "gorsel_not": "",
         "kaynak": "İHA",
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/yilin-ilk-gununde-kuzuyaylada-kar-keyfi-119568723",
-        "manset": true,
+        "manset": false,
         "son_dakika": false,
         "tarih": "2027-01-01 12:29"
     },
