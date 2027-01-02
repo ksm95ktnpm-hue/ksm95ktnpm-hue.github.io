@@ -1,5 +1,80 @@
 [
     {
+        "id": 88,
+        "baslik": "Kocaelispor altyapısından iki futbolcuya 4,5 yıllık sözleşme",
+        "ozet": "Mehmet Altaş ve Fatihhan Demir profesyonel oldu.",
+        "icerik": "Kocaelispor, altyapısında yetişen Mehmet Altaş ve Fatihhan Demir ile profesyonel sözleşme imzaladı.\n\nKulübün açıklamasına göre iki futbolcunun sözleşmesi de 4,5 yıl sürecek.",
+        "kategori": "spor",
+        "ilce": "",
+        "gorsel": "assets/foto/top.jpg",
+        "gorsel_not": "",
+        "kaynak": "AA",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kocaelispor-altyapisindan-2-futbolcuyla-profesyonel-sozlesme-imzaladi-119569407",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-02 13:30"
+    },
+    {
+        "id": 87,
+        "baslik": "Selçuk İnan: Berkan Kutlu için resmî teklif gelmedi",
+        "ozet": "Kocaelispor, 13 Ocak'ta kupada Fenerbahçe deplasmanına çıkacak.",
+        "icerik": "Kocaelispor Teknik Direktörü Selçuk İnan, adı Fenerbahçe ile anılan Berkan Kutlu için kulübe resmî bir teklif gelmediğini söyledi.\n\nİnan, Körfez Brunga Tesisleri'ndeki antrenman öncesinde gazetecilerin sorularını yanıtladı. Transfer döneminde birkaç oyuncu alınabileceğini, görüştükleri isimler olduğunu belirtti.\n\n## Ligde 5. sıra\n\nKocaelispor ilk 16 haftada 30 puan topladı ve devre arasına 5. sırada girdi. İnan, beklentilerinin üzerinde bir ilk yarı geçirdiklerini söyledi.\n\n## Kupada rakip Fenerbahçe\n\nTakım, Ziraat Türkiye Kupası son 16 turunda 13 Ocak'ta Fenerbahçe ile deplasmanda oynayacak. İnan, \"İnşallah Fenerbahçe'yi eleyebiliriz\" dedi.",
+        "kategori": "spor",
+        "ilce": "",
+        "gorsel": "assets/foto/stad2.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/selcuk-inandan-berkan-kutlu-aciklamasi-resmi-bir-teklif-olmadi-kocaelispor-teknik-119569363",
+        "manset": true,
+        "son_dakika": false,
+        "tarih": "2027-01-02 12:44"
+    },
+    {
+        "id": 86,
+        "baslik": "MSB kaynakları: Türk hava sahası İran saldırısında kullanılmadı",
+        "ozet": "Bakanlık kaynakları, aksini gösteren görsellerin gerçek olmadığını açıkladı.",
+        "icerik": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail uçaklarının İran'a saldırırken Türk hava sahasını kullanmadığını açıkladı.\n\nBazı yayınlarda uçakların Türkiye üzerinden geçtiğini gösteren görseller paylaşılmıştı. Bakanlık kaynakları bu görsellerin gerçeği yansıtmadığını ve gelişmelerin yakından izlendiğini belirtti.",
+        "kategori": "turkiye",
+        "ilce": "",
+        "gorsel": "assets/foto/bayrak.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://www.haberturk.com/gundem/msb-kaynaklari-turk-hava-sahasinin-kullanildigina-dair-gorseller-gercek-disi-3939598",
+        "manset": true,
+        "son_dakika": true,
+        "tarih": "2027-01-02 12:42"
+    },
+    {
+        "id": 85,
+        "baslik": "Şantiyede akıma kapılan işçi 7 ay sonra hayatını kaybetti",
+        "ozet": "Kaza 14 Mayıs'ta Kocaeli'de bir şantiyede olmuştu.",
+        "icerik": "Kocaeli'de bir şantiyede elektrik akımına kapılan demir ustası, 1 Ocak'ta hayatını kaybetti. İşçi 7 ayı aşkın süredir hastanede tedavi görüyordu.\n\nKaza 14 Mayıs'ta oldu. İşçi, beton karıştırmak için asansörlü platforma çıkmıştı. İddiaya göre mikserin kablosundaki elektrik kaçağı nedeniyle akıma kapıldı.\n\nCenaze, memleketi Kars'a götürüldü. Ailesine ve yakınlarına başsağlığı diliyoruz.\n\nKazayla ilgili soruşturmanın durumu haberlerde yer almadı.",
+        "kategori": "gundem",
+        "ilce": "",
+        "gorsel": "assets/foto/insaat.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/santiyede-akima-kapilmisti-7-ay-sonra-yasamini-yitirdi-119569301",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-02 11:55"
+    },
+    {
+        "id": 84,
+        "baslik": "Büyükşehir 472 muhtarla mahallelerin ihtiyaçlarını görüştü",
+        "ozet": "Toplantılarda 2027'de yapılması planlanan projeler de konuşuldu.",
+        "icerik": "Kocaeli Büyükşehir Belediyesi, kentteki 472 mahallenin muhtarıyla görüştü. Toplantılar ilçe ilçe yapıldı.\n\nMuhtarlar mahallelerinin ihtiyaçlarını ve çözüm bekleyen sorunlarını anlattı. 2027'de yapılması planlanan projeler de konuşuldu.\n\nBelediye, taleplerin kayda alınıp ilgili birimlere iletildiğini açıkladı. Hangi mahallede ne yapılacağına dair ayrıntı paylaşılmadı.",
+        "kategori": "gundem",
+        "ilce": "",
+        "gorsel": "assets/foto/meclis.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/472-muhtarla-mahallelerin-ihtiyaclari-masaya-yatirildi-119569279",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-02 11:38"
+    },
+    {
         "id": 83,
         "baslik": "Büyükşehir'in ücretsiz davet evi 8 ayda 17 bin 933 kişiyi ağırladı",
         "ozet": "Gönül Bahçem Davet Evi'nde 154 etkinlik düzenlendi.",
@@ -63,7 +138,7 @@
         "id": 79,
         "baslik": "ABD ve İsrail İran'a saldırdı, İran füzelerle karşılık verdi",
         "ozet": "Tahran ve Meşhed dahil birçok kentte patlama sesleri duyuldu.",
-        "icerik": "ABD ve İsrail, 2 Ocak gecesi İran'a hava ve füze saldırıları başlattı. İran da İsrail'e füzelerle karşılık verdi.\n\nİran devlet televizyonu Tahran, Meşhed, Kereç, İsfahan, Gazvin ve Merivan'da patlama sesleri duyulduğunu bildirdi. İran Atom Enerjisi Kurumu, Fordo Nükleer Tesisi'nin de hedef alındığını açıkladı. Tesiste hasar olup olmadığı belirtilmedi.\n\nİran devlet televizyonu, eski nükleer başmüzakereci Said Celili'nin saldırılarda eşi ve oğluyla birlikte hayatını kaybettiğini duyurdu.\n\nİsrail'in birçok kentinde sirenler çaldı. Ülkede eğitime ara verildi. İran ordusu, bölgedeki ABD üslerini de insansız hava araçlarıyla hedef aldığını açıkladı.\n\n## Taraflar ne dedi?\n\n- ABD Başkanı Donald Trump, İran'ın nükleer silaha sahip olamayacağını söyledi.\n- İsrail Başbakanı Gadi Eisenkot, İran'ın nükleer ve askerî gücünü hedef aldıklarını belirtti.\n- İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkesinin yanıtının \"ezici\" olacağını söyledi.\n\n## Doğrulanmayan bilgi\n\nTrump, İran lideri Mücteba Hamaney'in ölmüş olabileceğini öne sürdü. Hamaney'in durumu hâlâ bilinmiyor.\n\n## Fidan'ın Tahran programı\n\nDışişleri Bakanı Hakan Fidan'ın 3 Ocak Pazar günü Tahran'da bölge ülkeleriyle bir toplantıya katılması planlanıyordu. Saldırılardan sonra toplantının yapılıp yapılmayacağı belli değil.\n\n## Uçuşlar etkilendi\n\nİran, Irak, Suriye ve İsrail hava sahalarını kapattı. Irak ve Suriye'ye giden Türk şirketlerinin uçakları İstanbul'a döndü.",
+        "icerik": "ABD ve İsrail, 2 Ocak gecesi İran'a hava ve füze saldırıları başlattı. İran da İsrail'e füzelerle karşılık verdi.\n\nİran devlet televizyonu Tahran, Meşhed, Kereç, İsfahan, Gazvin ve Merivan'da patlama sesleri duyulduğunu bildirdi. İran Atom Enerjisi Kurumu, Fordo Nükleer Tesisi'nin de hedef alındığını açıkladı. Tesiste hasar olup olmadığı belirtilmedi.\n\nİran devlet televizyonu, eski nükleer başmüzakereci Said Celili'nin saldırılarda eşi ve oğluyla birlikte hayatını kaybettiğini duyurdu.\n\nİsrail'in birçok kentinde sirenler çaldı. Ülkede eğitime ara verildi. İran ordusu, bölgedeki ABD üslerini de insansız hava araçlarıyla hedef aldığını açıkladı.\n\n## Taraflar ne dedi?\n\n- ABD Başkanı Donald Trump, İran'ın nükleer silaha sahip olamayacağını söyledi.\n- İsrail Başbakanı Gadi Eisenkot, İran'ın nükleer ve askerî gücünü hedef aldıklarını belirtti.\n- İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkesinin yanıtının \"ezici\" olacağını söyledi.\n\n## Doğrulanmayan bilgi\n\nTrump, İran lideri Mücteba Hamaney'in ölmüş olabileceğini öne sürdü. Hamaney'in X hesabından öğle saatlerinde bir video paylaşıldı. Videoda önceki lider Ali Hamaney'in görüntüleri vardı. Mücteba Hamaney'in durumu hâlâ bilinmiyor.\n\n## Irak'ta da saldırılar\n\nIrak'ın Kerbela kentindeki bir bölgeye füze saldırısı düzenlendi. Irak makamları çok sayıda kişinin öldüğünü ve yaralandığını açıkladı. Erbil'de de patlamalar oldu.\n\n## Fidan'ın Tahran programı\n\nDışişleri Bakanı Hakan Fidan'ın 3 Ocak Pazar günü Tahran'da bölge ülkeleriyle bir toplantıya katılması planlanıyordu. Saldırılardan sonra toplantının yapılıp yapılmayacağı belli değil.\n\n## Hava sahası\n\nMilli Savunma Bakanlığı kaynakları, saldırılarda Türk hava sahasının kullanılmadığını açıkladı.\n\nİran, Irak, Suriye ve İsrail hava sahalarını kapattı. Irak ve Suriye'ye giden Türk şirketlerinin uçakları İstanbul'a döndü.",
         "kategori": "turkiye",
         "ilce": "",
         "gorsel": "assets/foto/tahran.jpg",
@@ -73,13 +148,13 @@
         "manset": true,
         "son_dakika": true,
         "tarih": "2027-01-02 07:36",
-        "guncel": "2027-01-02 10:43"
+        "guncel": "2027-01-02 13:43"
     },
     {
         "id": 78,
         "baslik": "Irak ve Suriye'ye giden uçaklar İstanbul'a döndü",
         "ozet": "İran'a yönelik saldırıların ardından bölgedeki bazı ülkeler hava sahasını kapattı.",
-        "icerik": "ABD ve İsrail'in İran'a saldırmasının ardından İran, Irak ve Suriye hava sahalarını kapattı. Irak ve Suriye'ye sefer yapan Türk şirketlerinin uçakları İstanbul'a geri döndü.\n\nEmirates ve Flydubai'nin bazı uçakları da İstanbul Havalimanı'na yönlendirildi. Havalimanına 7 uçağın inmesi bekleniyordu.\n\n## Yolcular ne yapmalı?\n\nBölgeye uçuşu olanların yola çıkmadan önce seferin durumunu havayolu şirketinden öğrenmesinde yarar var.",
+        "icerik": "ABD ve İsrail'in İran'a saldırmasının ardından İran, Irak ve Suriye hava sahalarını kapattı. Irak ve Suriye'ye sefer yapan Türk şirketlerinin uçakları İstanbul'a geri döndü.\n\nIrak, hava sahasını 24 saat süreyle kapattığını duyurdu. Karar, gelişmelere göre yeniden değerlendirilecek.\n\nEmirates ve Flydubai'nin bazı uçakları da İstanbul Havalimanı'na yönlendirildi. Havalimanına 7 uçağın inmesi bekleniyordu.\n\n## Yolcular ne yapmalı?\n\nBölgeye uçuşu olanların yola çıkmadan önce seferin durumunu havayolu şirketinden öğrenmesinde yarar var.",
         "kategori": "turkiye",
         "ilce": "",
         "gorsel": "assets/foto/ucak.jpg",
@@ -88,7 +163,8 @@
         "kaynak_url": "https://www.cnnturk.com/dunya/irana-yonelik-saldirilarin-ardindan-bazi-ulkeler-hava-sahasini-kapatti-3519987",
         "manset": true,
         "son_dakika": false,
-        "tarih": "2027-01-02 07:33"
+        "tarih": "2027-01-02 07:33",
+        "guncel": "2027-01-02 13:43"
     },
     {
         "id": 77,
@@ -191,7 +267,7 @@
         "gorsel_not": "",
         "kaynak": "Habertürk",
         "kaynak_url": "https://www.haberturk.com/ekonomi/gida-etiketlerinde-tadinda-donemi-bitti-3939456",
-        "manset": true,
+        "manset": false,
         "son_dakika": false,
         "tarih": "2027-01-01 17:41"
     },
@@ -237,7 +313,7 @@
         "kaynak": "AA",
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kocaelide-sarampole-devrilen-traktorun-surucusu-oldu-119568932",
         "manset": false,
-        "son_dakika": true,
+        "son_dakika": false,
         "tarih": "2027-01-01 15:56",
         "guncel": "2027-01-01 19:43"
     },
@@ -358,7 +434,7 @@
         "gorsel_not": "",
         "kaynak": "CNN Türk, AA",
         "kaynak_url": "https://www.cnnturk.com/ekonomi/otomobil-motosiklet-karavan-2027-mtv-ucretleri-belli-oldu-3519496",
-        "manset": true,
+        "manset": false,
         "son_dakika": false,
         "tarih": "2027-01-01 10:54"
     },
@@ -639,7 +715,7 @@
         "id": 48,
         "baslik": "Kocaeli'de şantiyede akıma kapılan işçinin beyin ölümü gerçekleşti",
         "ozet": "Demir ustası, mayıs ayındaki kazadan bu yana hastanede tedavi görüyordu.",
-        "icerik": "Kocaeli'de bir şantiyede elektrik akımına kapılan demir ustasının beyin ölümünün gerçekleştiği öğrenildi. İşçi yedi ayı aşkın süredir hastanede tedavi görüyordu.\n\nKaza 14 Mayıs'ta oldu. İşçi, beton karıştırmak için asansörlü platforma çıkmıştı. İddiaya göre mikserin elektrik kablosundaki kaçak nedeniyle akıma kapıldı ve kalbi durdu. Çalışma arkadaşlarının ilk müdahalesinin ardından hastaneye kaldırıldı.\n\nHaberde kazayla ilgili soruşturmanın durumuna dair bilgi yer almadı.",
+        "icerik": "Kocaeli'de bir şantiyede elektrik akımına kapılan demir ustasının beyin ölümünün gerçekleştiği öğrenildi. İşçi yedi ayı aşkın süredir hastanede tedavi görüyordu.\n\nKaza 14 Mayıs'ta oldu. İşçi, beton karıştırmak için asansörlü platforma çıkmıştı. İddiaya göre mikserin elektrik kablosundaki kaçak nedeniyle akıma kapıldı ve kalbi durdu. Çalışma arkadaşlarının ilk müdahalesinin ardından hastaneye kaldırıldı.\n\nHaberde kazayla ilgili soruşturmanın durumuna dair bilgi yer almadı.\n\nGüncelleme: İşçi 1 Ocak'ta hayatını kaybetti.",
         "kategori": "gundem",
         "ilce": "",
         "gorsel": "assets/foto/insaat.jpg",
@@ -648,7 +724,8 @@
         "kaynak_url": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/7-aydir-yasam-mucadelesi-veren-iscinin-beyin-olumu-gerceklesti-santiyede-elektrik-akimina-119567840",
         "manset": false,
         "son_dakika": false,
-        "tarih": "2026-12-31 15:19"
+        "tarih": "2026-12-31 15:19",
+        "guncel": "2027-01-02 13:43"
     },
     {
         "id": 47,
