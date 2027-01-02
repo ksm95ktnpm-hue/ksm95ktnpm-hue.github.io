@@ -1,5 +1,50 @@
 [
     {
+        "id": 91,
+        "baslik": "MTV'nin ilk taksiti için son gün 1 Şubat",
+        "ozet": "Ödeme, şifre girmeden plaka ve kimlik numarasıyla yapılabiliyor.",
+        "icerik": "Motorlu taşıtlar vergisinde (MTV) ilk taksit ödemeleri başladı. Son gün 1 Şubat Pazartesi.\n\n## Nasıl ödenir?\n\n- Dijital Vergi Dairesi veya GİB Mobil uygulaması\n- Vergi tahsil eden bankalar\n- Vergi dairesi vezneleri\n- PTT şubeleri\n\nİnternetten ödemede şifre gerekmiyor. Plaka, kimlik numarası ve tescil tarihi ya da sahiplik belgesi tarihi yeterli.\n\n## Sahte sitelere dikkat\n\nGelir İdaresi, dolandırıcılığa karşı tarayıcıya gib.gov.tr adresinin elle yazılmasını istiyor.",
+        "kategori": "ekonomi",
+        "ilce": "",
+        "gorsel": "assets/foto/odeme.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://www.haberturk.com/ekonomi/mtv-de-ilk-taksit-odemesi-ne-zaman-3939641",
+        "manset": false,
+        "son_dakika": false,
+        "tarih": "2027-01-02 16:34"
+    },
+    {
+        "id": 90,
+        "baslik": "Türkiye'den ABD, İsrail ve İran'a ateşkes çağrısı",
+        "ozet": "Dışişleri Bakanı Hakan Fidan, İranlı mevkidaşıyla telefonda görüştü.",
+        "icerik": "Dışişleri Bakanlığı; ABD, İsrail ve İran'ı bir an önce ateşkes ilan etmeye çağırdı.\n\nAçıklamada, çatışmaların daha geniş ve yıkıcı bir savaşa dönüşmesinden derin endişe duyulduğu belirtildi. Türkiye'nin bölgede her türlü savaşa karşı olduğu vurgulandı ve taraflardan barış görüşmelerine dönmeleri istendi.\n\nBakanlık, vatandaşların savaşın etkilerinden korunması için gerekli tedbirlerin alındığını da duyurdu.\n\n## Fidan'dan telefon görüşmeleri\n\nDışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile görüştü. Fidan, Türkiye'nin diplomasinin yeniden başlamasına her türlü desteği vermeye hazır olduğunu söyledi. Suriye Dışişleri Bakanı Esad Hasan Şeybani ile de görüştü.",
+        "kategori": "turkiye",
+        "ilce": "",
+        "gorsel": "assets/foto/bayrak2.jpg",
+        "gorsel_not": "",
+        "kaynak": "CNN Türk",
+        "kaynak_url": "https://www.cnnturk.com/dunya/turkiyeden-abd-israil-ve-irana-acil-cagri-ateskes-ilan-edin-3520154",
+        "manset": true,
+        "son_dakika": true,
+        "tarih": "2027-01-02 16:23"
+    },
+    {
+        "id": 89,
+        "baslik": "İran'daki Türk vatandaşlarına uyarı: Kara sınır kapıları açık",
+        "ozet": "Büyükelçilik, gerekmedikçe dışarı çıkılmamasını istedi.",
+        "icerik": "Türkiye'nin Tahran Büyükelçiliği, İran'daki Türk vatandaşlarından güvenli bölgelerde kalmalarını istedi. Askerî alanlardan uzak durulması ve gerekmedikçe dışarı çıkılmaması da tavsiye edildi.\n\nİran hava sahası kapalı. Ancak Esendere, Kapıköy ve Gürbulak sınır kapıları açık. Vatandaşlar kara yoluyla Türkiye'ye dönebiliyor.\n\n## Acil durum telefonları\n\n- Konsolosluk Çağrı Merkezi: +90 312 292 29 29\n- Tahran Büyükelçiliği: +98 912 130 22 58\n- Tebriz Başkonsolosluğu: +98 910 269 28 77\n- Urumiye Başkonsolosluğu: +98 910 268 20 99\n- Meşhed Başkonsolosluğu: +98 900 474 17 07\n\n## Sınırda yığılma var mı?\n\nCumhurbaşkanlığı Dezenformasyonla Mücadele Merkezi, İran sınır kapılarında olağan dışı bir yığılma olmadığını açıkladı.",
+        "kategori": "turkiye",
+        "ilce": "",
+        "gorsel": "assets/foto/pasaport.jpg",
+        "gorsel_not": "",
+        "kaynak": "Habertürk",
+        "kaynak_url": "https://www.haberturk.com/gundem/turkiye-nin-tahran-buyukelciligi-nden-iran-daki-turk-vatandaslarina-yonelik-guvenlik-duyurusu-3939624",
+        "manset": true,
+        "son_dakika": false,
+        "tarih": "2027-01-02 14:58"
+    },
+    {
         "id": 88,
         "baslik": "Kocaelispor altyapısından iki futbolcuya 4,5 yıllık sözleşme",
         "ozet": "Mehmet Altaş ve Fatihhan Demir profesyonel oldu.",
@@ -40,8 +85,8 @@
         "gorsel_not": "",
         "kaynak": "Habertürk",
         "kaynak_url": "https://www.haberturk.com/gundem/msb-kaynaklari-turk-hava-sahasinin-kullanildigina-dair-gorseller-gercek-disi-3939598",
-        "manset": true,
-        "son_dakika": true,
+        "manset": false,
+        "son_dakika": false,
         "tarih": "2027-01-02 12:42"
     },
     {
@@ -138,7 +183,7 @@
         "id": 79,
         "baslik": "ABD ve İsrail İran'a saldırdı, İran füzelerle karşılık verdi",
         "ozet": "Tahran ve Meşhed dahil birçok kentte patlama sesleri duyuldu.",
-        "icerik": "ABD ve İsrail, 2 Ocak gecesi İran'a hava ve füze saldırıları başlattı. İran da İsrail'e füzelerle karşılık verdi.\n\nİran devlet televizyonu Tahran, Meşhed, Kereç, İsfahan, Gazvin ve Merivan'da patlama sesleri duyulduğunu bildirdi. İran Atom Enerjisi Kurumu, Fordo Nükleer Tesisi'nin de hedef alındığını açıkladı. Tesiste hasar olup olmadığı belirtilmedi.\n\nİran devlet televizyonu, eski nükleer başmüzakereci Said Celili'nin saldırılarda eşi ve oğluyla birlikte hayatını kaybettiğini duyurdu.\n\nİsrail'in birçok kentinde sirenler çaldı. Ülkede eğitime ara verildi. İran ordusu, bölgedeki ABD üslerini de insansız hava araçlarıyla hedef aldığını açıkladı.\n\n## Taraflar ne dedi?\n\n- ABD Başkanı Donald Trump, İran'ın nükleer silaha sahip olamayacağını söyledi.\n- İsrail Başbakanı Gadi Eisenkot, İran'ın nükleer ve askerî gücünü hedef aldıklarını belirtti.\n- İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkesinin yanıtının \"ezici\" olacağını söyledi.\n\n## Doğrulanmayan bilgi\n\nTrump, İran lideri Mücteba Hamaney'in ölmüş olabileceğini öne sürdü. Hamaney'in X hesabından öğle saatlerinde bir video paylaşıldı. Videoda önceki lider Ali Hamaney'in görüntüleri vardı. Mücteba Hamaney'in durumu hâlâ bilinmiyor.\n\n## Irak'ta da saldırılar\n\nIrak'ın Kerbela kentindeki bir bölgeye füze saldırısı düzenlendi. Irak makamları çok sayıda kişinin öldüğünü ve yaralandığını açıkladı. Erbil'de de patlamalar oldu.\n\n## Fidan'ın Tahran programı\n\nDışişleri Bakanı Hakan Fidan'ın 3 Ocak Pazar günü Tahran'da bölge ülkeleriyle bir toplantıya katılması planlanıyordu. Saldırılardan sonra toplantının yapılıp yapılmayacağı belli değil.\n\n## Hava sahası\n\nMilli Savunma Bakanlığı kaynakları, saldırılarda Türk hava sahasının kullanılmadığını açıkladı.\n\nİran, Irak, Suriye ve İsrail hava sahalarını kapattı. Irak ve Suriye'ye giden Türk şirketlerinin uçakları İstanbul'a döndü.",
+        "icerik": "ABD ve İsrail, 2 Ocak gecesi İran'a hava ve füze saldırıları başlattı. İran da İsrail'e füzelerle karşılık verdi.\n\nİran devlet televizyonu Tahran, Meşhed, Kereç, İsfahan, Gazvin ve Merivan'da patlama sesleri duyulduğunu bildirdi. İran Atom Enerjisi Kurumu, Fordo Nükleer Tesisi'nin de hedef alındığını açıkladı. Tesiste hasar olup olmadığı belirtilmedi.\n\nİran devlet televizyonu, eski nükleer başmüzakereci Said Celili'nin saldırılarda eşi ve oğluyla birlikte hayatını kaybettiğini duyurdu.\n\nİsrail'in birçok kentinde sirenler çaldı. Ülkede eğitime ara verildi. İran ordusu, bölgedeki ABD üslerini de insansız hava araçlarıyla hedef aldığını açıkladı.\n\n## Taraflar ne dedi?\n\n- ABD Başkanı Donald Trump, İran'ın nükleer silaha sahip olamayacağını söyledi.\n- İsrail Başbakanı Gadi Eisenkot, İran'ın nükleer ve askerî gücünü hedef aldıklarını belirtti.\n- İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkesinin yanıtının \"ezici\" olacağını söyledi.\n\n## Doğrulanmayan bilgi\n\nTrump, İran lideri Mücteba Hamaney'in ölmüş olabileceğini öne sürdü. Hamaney'in X hesabından öğle saatlerinde bir video paylaşıldı. Videoda önceki lider Ali Hamaney'in görüntüleri vardı. Mücteba Hamaney'in durumu hâlâ bilinmiyor.\n\n## Irak'ta da saldırılar\n\nIrak ordusu, ülkede 10 ildeki 25 noktanın hedef alındığını açıkladı. Saldırılarda 42 kişi hayatını kaybetti, 165 kişi yaralandı.\n\n## Türkiye'den ateşkes çağrısı\n\nDışişleri Bakanlığı taraflara ateşkes çağrısı yaptı. Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile telefonda görüştü.\n\nFidan'ın 3 Ocak Pazar günü Tahran'da bölge ülkeleriyle bir toplantıya katılması planlanıyordu. Saldırılardan sonra toplantının yapılıp yapılmayacağı belli değil.\n\n## Hava sahası\n\nMilli Savunma Bakanlığı kaynakları, saldırılarda Türk hava sahasının kullanılmadığını açıkladı.\n\nİran, Irak, Suriye ve İsrail hava sahalarını kapattı. Irak ve Suriye'ye giden Türk şirketlerinin uçakları İstanbul'a döndü.",
         "kategori": "turkiye",
         "ilce": "",
         "gorsel": "assets/foto/tahran.jpg",
@@ -148,7 +193,7 @@
         "manset": true,
         "son_dakika": true,
         "tarih": "2027-01-02 07:36",
-        "guncel": "2027-01-02 13:43"
+        "guncel": "2027-01-02 16:43"
     },
     {
         "id": 78,
@@ -161,7 +206,7 @@
         "gorsel_not": "",
         "kaynak": "CNN Türk",
         "kaynak_url": "https://www.cnnturk.com/dunya/irana-yonelik-saldirilarin-ardindan-bazi-ulkeler-hava-sahasini-kapatti-3519987",
-        "manset": true,
+        "manset": false,
         "son_dakika": false,
         "tarih": "2027-01-02 07:33",
         "guncel": "2027-01-02 13:43"
@@ -427,7 +472,7 @@
         "id": 60,
         "baslik": "2027 motorlu taşıtlar vergisi belli oldu, ilk taksit ocakta",
         "ozet": "Vergi yüzde 27,83 arttı. Ödeme ocak ve temmuzda iki taksitle yapılacak.",
-        "icerik": "Motorlu taşıtlar vergisinin (MTV) 2027 tutarları Resmî Gazete'de yayımlandı. Tutarlar yüzde 27,83 oranında güncellendi ve 1 Ocak'ta yürürlüğe girdi.\n\n## 1-3 yaş arası otomobiller\n\n- Motoru 1300 cc ve altında olanlar: 7.350 ile 8.822 lira arası\n- Motoru 1301-1600 cc olanlar: 12.803 ile 15.375 lira arası\n\nTutar, aracın değerine göre değişiyor. 2018'den önce tescil edilen araçlarda ise yalnızca motor hacmi ve yaş dikkate alınıyor.\n\n## Diğer araçlar\n\n- Motosiklet: 173 liradan başlıyor\n- Minibüs (1-6 yaş): 8.788 lira\n- Elektrikli otomobil: kendi dilimindeki tutarın yüzde 25'i\n\nİlk taksit ocak, ikinci taksit temmuz ayında ödenecek. Borcunuzu e-Devlet'ten veya Dijital Vergi Dairesi'nden sorgulayabilirsiniz.",
+        "icerik": "Motorlu taşıtlar vergisinin (MTV) 2027 tutarları Resmî Gazete'de yayımlandı. Tutarlar yüzde 27,83 oranında güncellendi ve 1 Ocak'ta yürürlüğe girdi.\n\n## 1-3 yaş arası otomobiller\n\n- Motoru 1300 cc ve altında olanlar: 7.350 ile 8.822 lira arası\n- Motoru 1301-1600 cc olanlar: 12.803 ile 15.375 lira arası\n\nTutar, aracın değerine göre değişiyor. 2018'den önce tescil edilen araçlarda ise yalnızca motor hacmi ve yaş dikkate alınıyor.\n\n## Diğer araçlar\n\n- Motosiklet: 173 liradan başlıyor\n- Minibüs (1-6 yaş): 8.788 lira\n- Elektrikli otomobil: kendi dilimindeki tutarın yüzde 25'i\n\nİlk taksitin son günü 1 Şubat Pazartesi. İkinci taksit temmuz ayında ödenecek. Borcunuzu e-Devlet'ten veya Dijital Vergi Dairesi'nden sorgulayabilirsiniz.",
         "kategori": "ekonomi",
         "ilce": "",
         "gorsel": "assets/foto/hesap.jpg",
@@ -436,7 +481,8 @@
         "kaynak_url": "https://www.cnnturk.com/ekonomi/otomobil-motosiklet-karavan-2027-mtv-ucretleri-belli-oldu-3519496",
         "manset": false,
         "son_dakika": false,
-        "tarih": "2027-01-01 10:54"
+        "tarih": "2027-01-01 10:54",
+        "guncel": "2027-01-02 16:43"
     },
     {
         "id": 59,
